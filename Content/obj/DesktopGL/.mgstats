@@ -1,0 +1,13 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_idle1.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_idle1.xnb","TextureProcessor","Texture2DContent",2157804,6291541,0.3416876
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_idle2.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_idle2.xnb","TextureProcessor","Texture2DContent",2152417,6291541,0.1922851
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_idle3.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_idle3.xnb","TextureProcessor","Texture2DContent",2158514,6291541,0.2452012
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_idle4.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_idle4.xnb","TextureProcessor","Texture2DContent",2153369,6291541,0.2180089
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_jump1.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_jump1.xnb","TextureProcessor","Texture2DContent",2124402,6291541,0.1794456
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_jump2.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_jump2.xnb","TextureProcessor","Texture2DContent",2130881,6291541,0.1901571
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_jump3.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_jump3.xnb","TextureProcessor","Texture2DContent",2123952,6291541,0.14953
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_jump4.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_jump4.xnb","TextureProcessor","Texture2DContent",2127330,6291541,0.1495329
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_walk1.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_walk1.xnb","TextureProcessor","Texture2DContent",2167266,6291541,0.1406931
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_walk2.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_walk2.xnb","TextureProcessor","Texture2DContent",2138761,6291541,0.1701864
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_walk3.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_walk3.xnb","TextureProcessor","Texture2DContent",2142856,6291541,0.1543096
+"c:/Users/misimsr/MyMonoGameProject/Content/Images/player_walk4.png","c:/Users/misimsr/MyMonoGameProject/Content/bin/DesktopGL/Images/player_walk4.xnb","TextureProcessor","Texture2DContent",2140150,6291541,0.1879947
